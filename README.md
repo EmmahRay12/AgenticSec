@@ -7,10 +7,6 @@ AgenticSec is a lightweight, deterministic governance layer that sits between au
 👉 **[Click here to view the Live Dashboard](https://agentic-linmbztrq-emmahray12.vercel.app)**
 *(Note: This is deployed on Vercel's serverless free tier. If it takes a few seconds to load the first time, please wait.)*
 
-## 🎥 Demo Video
-👉 **[Watch the 1-minute Demo Video](YOUR_YOUTUBE_LINK_HERE)**
-*(Aap video banane ke baad yahan YouTube ka link daal dena)*
-
 ## 🛠️ Tech Stack
 - **Frontend:** HTML, CSS, Vanilla JavaScript (Custom Dark Dashboard UI)
 - **Backend:** Python, FastAPI
